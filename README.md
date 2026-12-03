@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E"><img width="140px" src="https://i.ytimg.com/vi/iIE_-YZYN-E/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E">80 Hero Animals That Saved Human Lives</a><br/>Dec 1, 2026</td></tr></table>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=917PJ13F7F8"><img width="140px" src="https://i.ytimg.com/vi/917PJ13F7F8/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=917PJ13F7F8">CCTV Caught What Nobody Expected</a><br/>Dec 2, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E"><img width="140px" src="https://i.ytimg.com/vi/iIE_-YZYN-E/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E">Hero Animals Protect People From Danger | Real Rescue Footage</a><br/>Dec 1, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=TD9AYKJI2f8"><img width="140px" src="https://i.ytimg.com/vi/TD9AYKJI2f8/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=TD9AYKJI2f8">Videos That Broke My Brain</a><br/>Nov 29, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=ZvXzY6_ye6s"><img width="140px" src="https://i.ytimg.com/vi/ZvXzY6_ye6s/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ZvXzY6_ye6s">Incredible Lightning Strikes Caught on Camera</a><br/>Nov 28, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=-ohB1ZGE8kc"><img width="140px" src="https://i.ytimg.com/vi/-ohB1ZGE8kc/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=-ohB1ZGE8kc">Terrifying Crocodile Encounters Caught on Camera</a><br/>Nov 26, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
