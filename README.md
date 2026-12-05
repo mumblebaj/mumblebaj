@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=Fr7z4HmoEKE"><img width="140px" src="https://i.ytimg.com/vi/Fr7z4HmoEKE/mqdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=unNiaBgy-Yk"><img width="140px" src="https://i.ytimg.com/vi/unNiaBgy-Yk/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=unNiaBgy-Yk">Damn Nature You Scary | Rare and Scary Animal Encounters</a><br/>Dec 5, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=Fr7z4HmoEKE"><img width="140px" src="https://i.ytimg.com/vi/Fr7z4HmoEKE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=Fr7z4HmoEKE">Industrial Disasters | Most Expensive Fails of 2026 Caught on Camera</a><br/>Dec 3, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=917PJ13F7F8"><img width="140px" src="https://i.ytimg.com/vi/917PJ13F7F8/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=917PJ13F7F8">CCTV Caught What Nobody Expected</a><br/>Dec 2, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E"><img width="140px" src="https://i.ytimg.com/vi/iIE_-YZYN-E/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=iIE_-YZYN-E">Hero Animals Protect People From Danger | Real Rescue Footage</a><br/>Dec 1, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=TD9AYKJI2f8"><img width="140px" src="https://i.ytimg.com/vi/TD9AYKJI2f8/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=TD9AYKJI2f8">Videos That Broke My Brain</a><br/>Nov 29, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
