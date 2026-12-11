@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4"><img width="140px" src="https://i.ytimg.com/vi/mJRBIx1LkB4/mqdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE"><img width="140px" src="https://i.ytimg.com/vi/rg0zHqUhHVE/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE">Idiots with Chainsaws: Tree Cutting Fails</a><br/>Dec 10, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4"><img width="140px" src="https://i.ytimg.com/vi/mJRBIx1LkB4/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4">Mining Gone Wrong | Heavy Machinery Fails Caught on Camera</a><br/>Dec 9, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=mLTSkUp9Jcw"><img width="140px" src="https://i.ytimg.com/vi/mLTSkUp9Jcw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mLTSkUp9Jcw">Snow Removal Fails | Massive Roof Avalanches That Trap People</a><br/>Dec 8, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=zJB0aNeCPyk"><img width="140px" src="https://i.ytimg.com/vi/zJB0aNeCPyk/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zJB0aNeCPyk">Videos That Broke My Brain</a><br/>Dec 6, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=unNiaBgy-Yk"><img width="140px" src="https://i.ytimg.com/vi/unNiaBgy-Yk/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=unNiaBgy-Yk">Damn Nature You Scary | Rare and Scary Animal Encounters</a><br/>Dec 5, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
