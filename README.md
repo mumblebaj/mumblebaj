@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU"><img width="140px" src="https://i.ytimg.com/vi/NXlTOkfaoSU/mqdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c"><img width="140px" src="https://i.ytimg.com/vi/o1fLdmk0B8c/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c">80 Strange Things Happening Right Now Around the World [Caught on Camera Edition]</a><br/>Dec 13, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU"><img width="140px" src="https://i.ytimg.com/vi/NXlTOkfaoSU/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU">Close Calls That Were Almost Too Late</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE"><img width="140px" src="https://i.ytimg.com/vi/rg0zHqUhHVE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE">Idiots with Chainsaws: Tree Cutting Fails</a><br/>Dec 10, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4"><img width="140px" src="https://i.ytimg.com/vi/mJRBIx1LkB4/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4">Dangerous Mining Accidents Caught On Camera</a><br/>Dec 9, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=mLTSkUp9Jcw"><img width="140px" src="https://i.ytimg.com/vi/mLTSkUp9Jcw/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=mLTSkUp9Jcw">Idiot Snow Removal: Massive Roof Avalanche</a><br/>Dec 8, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
