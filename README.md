@@ -87,7 +87,7 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
 <!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c"><img width="140px" src="https://i.ytimg.com/vi/o1fLdmk0B8c/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c">80 Strange Things Happening Right Now Around the World [Caught on Camera Edition]</a><br/>Dec 13, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU"><img width="140px" src="https://i.ytimg.com/vi/NXlTOkfaoSU/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU">Close Calls That Were Almost Too Late</a><br/>Dec 12, 2026</td></tr></table>
+<td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU">Luckiest Close Calls | One Second from Disaster</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE"><img width="140px" src="https://i.ytimg.com/vi/rg0zHqUhHVE/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE">Idiots with Chainsaws: Tree Cutting Fails</a><br/>Dec 10, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=mJRBIx1LkB4"><img width="140px" src="https://i.ytimg.com/vi/mJRBIx1LkB4/mqdefault.jpg"></a></td>
