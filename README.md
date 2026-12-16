@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU"><img width="140px" src="https://i.ytimg.com/vi/ZZTLfCWuxXU/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU">Most Ridiculous Worker Mistakes Caught on Camera</a><br/>Dec 15, 2026</td></tr></table>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=qxczzoJYtLA"><img width="140px" src="https://i.ytimg.com/vi/qxczzoJYtLA/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=qxczzoJYtLA">Wild Elephants Get Too Close to Other Animals | Unbelievable Encounters</a><br/>Dec 16, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU"><img width="140px" src="https://i.ytimg.com/vi/ZZTLfCWuxXU/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU">Dumb Workers Ruin Their Job In Seconds</a><br/>Dec 15, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c"><img width="140px" src="https://i.ytimg.com/vi/o1fLdmk0B8c/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c">80 Strange Things Happening Right Now Around the World [Caught on Camera Edition]</a><br/>Dec 13, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU"><img width="140px" src="https://i.ytimg.com/vi/NXlTOkfaoSU/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=NXlTOkfaoSU">Luckiest Close Calls | One Second from Disaster</a><br/>Dec 12, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE"><img width="140px" src="https://i.ytimg.com/vi/rg0zHqUhHVE/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=rg0zHqUhHVE">Idiots with Chainsaws: Tree Cutting Fails</a><br/>Dec 10, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
