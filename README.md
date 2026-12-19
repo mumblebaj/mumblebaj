@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=tvsouV47Zdg"><img width="140px" src="https://i.ytimg.com/vi/tvsouV47Zdg/mqdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=uZW32b9QXto"><img width="140px" src="https://i.ytimg.com/vi/uZW32b9QXto/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=uZW32b9QXto">Terrifying Big Cat Encounters Caught on Camera</a><br/>Dec 19, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=tvsouV47Zdg"><img width="140px" src="https://i.ytimg.com/vi/tvsouV47Zdg/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=tvsouV47Zdg">Icy Road Madness | When Cars Lose All Control</a><br/>Dec 17, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=qxczzoJYtLA"><img width="140px" src="https://i.ytimg.com/vi/qxczzoJYtLA/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=qxczzoJYtLA">12 Intense Elephant Encounters With Other Animals</a><br/>Dec 16, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU"><img width="140px" src="https://i.ytimg.com/vi/ZZTLfCWuxXU/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=ZZTLfCWuxXU">Dumb Workers Ruin Their Job In Seconds</a><br/>Dec 15, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c"><img width="140px" src="https://i.ytimg.com/vi/o1fLdmk0B8c/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=o1fLdmk0B8c">80 Moments That Broke Reality on Camera</a><br/>Dec 13, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
