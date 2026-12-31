@@ -84,12 +84,12 @@ I enjoy different projects and interesting tech <img src="https://media.giphy.co
   ## A Little More About Me.
   I like videos on new tools and new constructions, be it home or Solar etc.
 
-<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=6Fl9bo-KZYI"><img width="140px" src="https://i.ytimg.com/vi/6Fl9bo-KZYI/mqdefault.jpg"></a></td>
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://www.youtube.com/watch?v=OMK80kAwNhY"><img width="140px" src="https://i.ytimg.com/vi/OMK80kAwNhY/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=OMK80kAwNhY">Heavy Machinery Gone Wrong | Worst Operators of 2026 Caught on Camera</a><br/>Dec 31, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=6Fl9bo-KZYI"><img width="140px" src="https://i.ytimg.com/vi/6Fl9bo-KZYI/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=6Fl9bo-KZYI">People Who Messed With the Wrong Guard Dogs</a><br/>Dec 30, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=yzJoC1heqX0"><img width="140px" src="https://i.ytimg.com/vi/yzJoC1heqX0/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=yzJoC1heqX0">Insane Ice Breaking Moments Caught on Camera</a><br/>Dec 29, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=KLWfF1mTD00"><img width="140px" src="https://i.ytimg.com/vi/KLWfF1mTD00/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=KLWfF1mTD00">When Wild Animals Get Way Too Close</a><br/>Dec 27, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=OAaLxf3sfvI"><img width="140px" src="https://i.ytimg.com/vi/OAaLxf3sfvI/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=OAaLxf3sfvI">Urban Winter Nightmares Caught on Camera</a><br/>Dec 26, 2026</td></tr></table>
 <!-- BLOG-POST-LIST:END -->
